@@ -2,9 +2,10 @@
 
 A modern, multi-step registration form built with React, Vite, and Tailwind CSS. This project demonstrates controlled components, state management, form validation with regex, and an intuitive wizard-style interface.
 
-![Registration Wizard Demo](https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80)
 
-![Live Link](https://regiatration-wizard.vercel.app)
+## 🌐 Live Demo
+
+[View Live Project](https://regiatration-wizard.vercel.app)
 
 ##  Features
 
